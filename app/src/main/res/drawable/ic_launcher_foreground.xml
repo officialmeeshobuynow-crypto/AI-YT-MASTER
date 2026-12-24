@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Rounded crimson play badge -->
+    <path
+        android:fillColor="#FF2D46"
+        android:pathData="M30,34 L78,34 C82,34 85,37 85,41 L85,67 C85,71 82,74 78,74 L30,74 C26,74 23,71 23,67 L23,41 C23,37 26,34 30,34 Z" />
+    <!-- Crisp white play triangle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,44 L66,54 L48,64 Z" />
+    <!-- Golden AI sparkle top-right -->
+    <path
+        android:fillColor="#FFB800"
+        android:pathData="M78,21 L80.5,27.5 L87,30 L80.5,32.5 L78,39 L75.5,32.5 L69,30 L75.5,27.5 Z" />
+</vector>
