@@ -251,7 +251,7 @@ def generate_metadata_with_gemini(
     language: str,
     is_short: bool,
     api_key: str,
-    model: str = "gemini-2.5-flash",
+    model: str = "gemini-3.5-flash-lite",
 ) -> VideoMetadata:
     if not api_key.strip():
         return generate_fallback_metadata(filename, notes, language, is_short)
@@ -625,7 +625,7 @@ def main() -> int:
     raw_folder = os.environ.get("DRIVE_FOLDER_ID", "")
     folder_id = extract_folder_id(raw_folder)
     gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
-    gemini_model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash").strip() or "gemini-2.5-flash"
+    gemini_model = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite").strip() or "gemini-3.5-flash-lite"
     language = os.environ.get("OUTPUT_LANGUAGE", "hinglish").strip().lower()
     privacy = os.environ.get("YOUTUBE_PRIVACY", "unlisted").strip().lower()
     category_id = os.environ.get("YOUTUBE_CATEGORY_ID", "22").strip() or "22"
